@@ -19,14 +19,14 @@
 
 ### En Windows (`cmd` o doble clic)
 ```cmd
-git clone [https://github.com/Fernandez-Nico/shortqr.git](https://github.com/Fernandez-Nico/shortqr.git)
+git clone https://github.com/Fernandez-Nico/shortqr.git
 cd shortqr
 scripts\start.bat
 ```
 
 ### En Linux (`bash`)
 ```bash
-git clone [https://github.com/Fernandez-Nico/shortqr.git](https://github.com/Fernandez-Nico/shortqr.git)
+git clone https://github.com/Fernandez-Nico/shortqr.git
 cd shortqr
 chmod +x scripts/start.sh
 ./scripts/start.sh
